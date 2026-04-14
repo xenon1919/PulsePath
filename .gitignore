@@ -1,0 +1,46 @@
+.env
+.venv/
+__pycache__/
+.streamlit/
+
+# Python artifacts
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Environments
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local databases and logs
+*.log
+*.sqlite
+*.sqlite3
+
+# Local memory/runtime outputs (keep source files in memory/)
+memory/*.tmp
+memory/*.bak
+
+# uv and tool caches
+.uv/
